@@ -3,8 +3,11 @@ Design the cargo robot which must be anti-colloidal and all weather proof, the b
 
 # TASK 2.2: WRITE USE CASE DIAGRAM TO REPRESENT THE ABOVE SYSTEM.
   
-User                                     |Cargo Robo|                              User Data base
-                                          1.Initiate the cargo setup
-                                          2.Setup to move cargo
-                                          3.Moving commodity to its destiny
+User Cargo Robo User Data base
+ 
+1.Initiate the cargo setup
+
+ 2.Setup to move cargo
+
+ 3.Moving commodity to its destiny
                                                           
