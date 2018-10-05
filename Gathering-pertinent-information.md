@@ -83,3 +83,43 @@ The advantages of a brushless motor over brushed motors are high power to weight
 
 -. Arduino = 750
 
+# Have you gone through any DIY projects?
+
+Yes
+
+I have attended state level science exhibitions in which i made a prototype of jet which was actually flying.
+
+I have even attended national level aero club training and competition which was held at Goa and secured 3rd ,in which we made a drone which could carry 3 pounds of weight.
+
+# Websites refered
+
+WWW.YOUTUBE.COM
+
+WWW.RAMMCYRC.CO.IN
+
+WWW.RCWIZZ.CO.UK
+
+WWW.INSTRUCTABLES.COM
+
+WWW.MECHATRONICS.COM
+
+WWW.ENGINEERSGARAGE.COM
+
+WWW.FORMS.ADAFRUIT.COM
+
+WWW.FORUM.ARDUINO.CC
+
+WWW.OPEN-ELECTRONICS.ORG/
+
+WWW.BESTENGINEERINGPROJECTS.COM
+
+WWW.ELPROCUS.COM
+
+WWW.MAKEMYPROJECT.IN
+
+WWW.ELECRONICSHUB.ORG
+
+WWW.ELECTRONICSFROUM.COM
+
+WWW.EDGEFXKITS.COM
+
