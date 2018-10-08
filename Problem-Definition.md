@@ -51,5 +51,23 @@ In order to understand what client wants,designer needs to do the following
      1.Ask Questions
      2.Brain Storming 
      Asking questions is an integral part of the entire design process and helps designer to understand client's needs in 
-a better way. Answers to those questions help the designer to establish client's objectives ,identify constraints and establishing functions in the initial phases of design while the questions also help for establishing requirements, generating design alternatives, modelling the design and evaluation at the later stages of design process.This process is demonstrated through the case study in the next section.     
-  
+a better way. Answers to those questions help the designer to establish client's objectives ,identify constraints and establishing functions in the initial phases of design while the questions also help for establishing requirements, generating design alternatives, modelling the design and evaluation at the later stages of design process.This process is demonstrated through the case study in the next section.
+
+|___QUESTIONS SUCH AS___|___THE QUESTIONS HELP THE DESIGNER TO___|
+|-----------------------|----------------------------------------|
+| 1.What is the cost of machine? | CLIENTS OBJECTIVES |
+| 2.What is the time taken by the machine to shift from one building to another ?|      |
+| 3.What are the features of the machine ?|        |
+| 4.Distance between the two multi-stored buildings?|     |
+| 5.What does cargo mean ?|      |
+| 6.To eliminate man-power (labours) ?|             |
+| 1.What is the maximum weight that a machine can be?|CONSTRAINTS|
+| 2.What materials can be the cargo bot made up of ?|      |
+| 3.What is size & dimension of the cargo bot ?|   |
+| 4.What is the maximum height that a cargo bot can fly ?|     |
+| 1.How will cargo bot interact with the users and costumers ?|ESTABLISHED FUNCTIONS|
+| 2.What kind of cargo does the bot deliver ?|       |
+| 3.What is the speed of cargo bot ?|     |
+|What is the time taken to recharge the battery ?|       | 
+
+## Following was the information obtained through and coustmer interaction. 
