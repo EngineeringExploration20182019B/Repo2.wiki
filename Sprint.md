@@ -5,3 +5,8 @@
 # Sprint planning
 
 ## 1.Flowchat
+
+![flowchat](https://user-images.githubusercontent.com/42744648/49498634-8cd1c600-f820-11e8-9e5e-50494759f310.jpg)
+
+## 2.Circuit
+
